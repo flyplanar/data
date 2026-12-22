@@ -2,10 +2,6 @@
 title: Planar — politique de confidentialité
 ---
 
----
-title: Planar — politique de confidentialité
----
-
 # Politique de confidentialité — Planar
 
 Dernière mise à jour : 22 décembre 2026
