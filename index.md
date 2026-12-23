@@ -8,4 +8,4 @@ Application de suivi de vol pour les passagers, éditée par MetrixMedia. · Fli
 
 - [Politique de confidentialité · Privacy policy](privacy/)
 - [Support](support/)
-- [Données hors ligne · Offline data](https://github.com/planarair/data)
+- [Données hors ligne · Offline data](https://github.com/flyplanar/data)
