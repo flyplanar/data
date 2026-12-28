@@ -7,6 +7,10 @@ Offline map and reference data used by the Planar flight app. The files are publ
 
 The app reads the large world archives with HTTP Range requests and only downloads the tiles along a planned route.
 
+## How it is built
+
+The [Data release](.github/workflows/data.yml) workflow runs on the 3rd of each month, or by hand from the Actions tab. It takes its scripts from [`tools/data`](https://github.com/flyplanar/planar/tree/main/tools/data) in the app repository and publishes here with the token GitHub gives it: there is no secret to set.
+
 ## Sources and licences
 
 | Data | Source | Licence |
